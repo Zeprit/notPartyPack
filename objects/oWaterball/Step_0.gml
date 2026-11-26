@@ -7,7 +7,7 @@ if (y < 576){
 	audio_emitter_position(myEmitter, x, y, 0);
 }else{
 	
-	if (x >= 1460) && (x <= 1545){
+	if (x >= 1428) && (x <= 1577){
 		var _me = photon_realtime_get_local_player_number();
 		var _master = photon_realtime_get_master_client_number();
 		if (_me == _master){
@@ -16,8 +16,8 @@ if (y < 576){
 		}
 	}
 	
-	instance_create_depth(x, y, depth, oWaterSplash);
-	audio_play_sound_on(myEmitter, sfxLowThumb, false, 1,,, random_range(1.2, 1.3));
+	instance_create_depth(x, y, 99, oWaterSplash);
+	audio_play_sound_at(sfxLowThumb, x, y, 0, 250, 1000, 1, false, 1, 1,, random_range(1.2, 1.3));
 	
 	instance_destroy();
 }

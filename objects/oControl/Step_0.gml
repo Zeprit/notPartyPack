@@ -47,7 +47,6 @@ camera_set_view_size(CAMERA, zooms * WIDTH, zooms * HEIGHT);
 
 //AUDIO LISTENER
 audio_listener_position(xxt, yyt, 0);
-audio_listener_orientation(0, 1, 0, 0, 0, 1);
 
 #endregion
 #region effects
@@ -161,13 +160,15 @@ if (room == rmMenu){
 				select--;
 			}
 			if (DOWN_PRESSED){
-				if (select < 2){ audio_play_sound(sfxSelect, 1, false, 1,,random_range(0.96, 1.04)); }
+				if (select < 1){ audio_play_sound(sfxSelect, 1, false, 1,,random_range(0.96, 1.04)); }
 				select++;
 			}
-			if (select > 2){ select = 2; }
+			if (select > 1){ select = 1; }
 			if (select < 0){ select = 0; }
 		
-			if (SPACE_PRESSED){
+			if (SPACE_PRESSED) && (select == 1){
+				game_end();
+			}else if (SPACE_PRESSED){
 				//audio_play_sound(sfxSelect, 1, false, 1,,random_range(1.3, 1.34));
 				audio_play_sound(sfxLowThumb, 1, false,,,2);
 				show_debug_message("joining room...");

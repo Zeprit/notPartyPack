@@ -65,7 +65,7 @@ constructor{
 	playerMax = _maxPlayers;
 }
 
-roomInfo[0] = new createRoom("Dragon Race", 4);
+roomInfo[0] = new createRoom("Harvest Kingdom", 8);
 roomInfo[1] = new createRoom("Hide and Seek", 6);
 roomInfo[2] = new createRoom("Coffee Sip", 4);
 
@@ -73,6 +73,10 @@ roomInfo[2] = new createRoom("Coffee Sip", 4);
 
 #endregion
 
+#region audio
+audio_falloff_set_model(audio_falloff_linear_distance);
+audio_listener_orientation(0, 1, 0, 0, 0, 1);
+#endregion
 
 game_state = "waiting";
 extraCheck = 10;

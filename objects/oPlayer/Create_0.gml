@@ -29,6 +29,9 @@ xScale = 1;
 legIndex = 0;
 headIndex = 0;
 
+canWalkSound = 0;
+makeWater = -1;
+
 
 pressRight = 0;
 pressLeft = 0;

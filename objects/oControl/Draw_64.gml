@@ -35,12 +35,14 @@ if (room == rmMenu){
 			var _txtWidth = (string_width(_txt)*_txtScale), _txtHeight = (string_height(_txt)*_txtScale);
 			draw_text_transformed((WIDTH/12), (HEIGHT/8), _txt, _txtScale, _txtScale, 0);
 			
-			for (var i = 0; i < 3; i++){
+			for (var i = 0; i < 2; i++){
 				var _txt = $"{roomInfo[i].name}  {roomInfo[i].playerCount}/{roomInfo[i].playerMax} players";
+				if (i == 1){ _txt = $"exit"; }
 				var _txtScale = 1.4 + (0.15*selectBounce[i]);
 				var _txtHeight = (string_height(_txt)*_txtScale) + 8;
 				var _txtBlend = c_white;
 				var _txtAlpha = 0.85 + (0.15*selectAlpha[i]);
+				
 				draw_text_transformed_colour((WIDTH/11) + (10*selectBounce[i]), (HEIGHT/2.5)+(_txtHeight*i), _txt, _txtScale, _txtScale, 0, _txtBlend, _txtBlend, _txtBlend, _txtBlend, _txtAlpha);
 			}
 
