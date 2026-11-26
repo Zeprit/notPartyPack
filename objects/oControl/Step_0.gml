@@ -433,6 +433,7 @@ if (_me == _master){
 		pumpkinProgress++;
 	}
 }
+
 /*
 	
 	if (game_state == "waiting"){
