@@ -65,7 +65,7 @@ constructor{
 	playerMax = _maxPlayers;
 }
 
-roomInfo[0] = new createRoom("Harvest Kingdom", 8);
+roomInfo[0] = new createRoom("Harvest Kingdom", 20);
 roomInfo[1] = new createRoom("Hide and Seek", 6);
 roomInfo[2] = new createRoom("Coffee Sip", 4);
 
