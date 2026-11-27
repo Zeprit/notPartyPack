@@ -105,7 +105,7 @@ if (state == ""){
 		or (((image_index % sprite_get_number(sPlayerWalk)) >= 16) && ((image_index % sprite_get_number(sPlayerWalk)) < 17)){
 			if (canWalkSound <= 0){
 				canWalkSound = 3;
-				audio_play_sound_on(myEmitter, sfxSelect, false, 1, random_range(0.2, 0.24),, random_range(1.35, 1.42));
+				audio_play_sound_on(myEmitter, choose(sfxFootStep1, sfxFootStep2), false, 1, random_range(0.1, 0.14),, random_range(1.15, 1.2));
 			}
 		}
 
@@ -272,6 +272,8 @@ if (state == "grab"){
 	
 				buffer_delete(b)
 			}
+			
+			audio_play_sound_on(myEmitter, sfxWoosh, false, 1, 1,, random_range(1.2, 1.32));
 			
 			image_index = 67;
 			state = "";

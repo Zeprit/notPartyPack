@@ -17,7 +17,7 @@ if (y < 576){
 	}
 	
 	instance_create_depth(x, y, 99, oWaterSplash);
-	audio_play_sound_at(sfxLowThumb, x, y, 0, 250, 1000, 1, false, 1, 1,, random_range(1.2, 1.3));
+	audio_play_sound_at(sfxWaterSplash, x, y, 0, 250, 1000, 1, false, 1, random_range(0.9, 1),, random_range(1.2, 1.3));
 	
 	instance_destroy();
 }
