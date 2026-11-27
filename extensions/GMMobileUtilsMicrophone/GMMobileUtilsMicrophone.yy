@@ -1,5 +1,5 @@
 {
-  "$GMExtension":"",
+  "$GMExtension":"v1",
   "%Name":"GMMobileUtilsMicrophone",
   "androidactivityinject":null,
   "androidclassname":"GMMobileUtilsMicrophone",
@@ -44,8 +44,10 @@
     {"$GMExtensionFrameworkEntry":"","%Name":"GMMobileUtilsMicrophone.xcframework","embed":0,"name":"GMMobileUtilsMicrophone.xcframework","resourceType":"GMExtensionFrameworkEntry","resourceVersion":"2.0","weakReference":false,},
   ],
   "license":"",
+  "maccodeinjection":"",
   "maccompilerflags":"",
   "maclinkerflags":"-ObjC",
+  "macProps":false,
   "macsourcedir":"",
   "name":"GMMobileUtilsMicrophone",
   "options":[

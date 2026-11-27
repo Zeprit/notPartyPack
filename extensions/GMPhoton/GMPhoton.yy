@@ -1,5 +1,5 @@
 {
-  "$GMExtension":"",
+  "$GMExtension":"v1",
   "%Name":"GMPhoton",
   "androidactivityinject":null,
   "androidclassname":"GMPhoton",
@@ -359,8 +359,10 @@
     {"$GMExtensionFrameworkEntry":"","%Name":"GMPhoton.xcframework","embed":1,"name":"GMPhoton.xcframework","resourceType":"GMExtensionFrameworkEntry","resourceVersion":"2.0","weakReference":false,},
   ],
   "license":"",
+  "maccodeinjection":"",
   "maccompilerflags":"",
   "maclinkerflags":"\"-ObjC\",\"-Xlinker\",\"-alias_list\",\"-Xlinker\",\"$(SRCROOT)/photon_aliases.txt\" -ObjC",
+  "macProps":false,
   "macsourcedir":"",
   "name":"GMPhoton",
   "options":[
