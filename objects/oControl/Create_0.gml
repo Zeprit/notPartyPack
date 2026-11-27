@@ -88,7 +88,7 @@ pumpkinProgress = 0;
 if (photon_realtime_get_master_client_number() == photon_realtime_get_local_player_number()){
     photon_realtime_room_properties_set_i32("pumpkin", 0);
 }else{
-	//pumpkinProgress = photon_realtime_room_properties_get_i32("pumpkin");
+	pumpkinProgress = photon_realtime_room_properties_get_i32("pumpkin");
 }
 
 // Every player starts NOT ready
